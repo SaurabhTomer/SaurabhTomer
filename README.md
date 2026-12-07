@@ -11,13 +11,16 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 **B.Tech CSE** student at IIMT University, Meerut
+- 🎓 **B.Tech CSE** graduate, IIMT University, Meerut (2026)
+- 💼 Currently an **R&D Intern** at Global Infoventures, Noida
+- 🏅 Former **Team Lead** at Smallfare, where I completed a 4-month Full Stack Developer internship
 - 💻 Passionate about building **scalable, production-ready full stack applications**
 - 🔧 Deep interest in **Backend Engineering, System Design & DevOps**
-- 🐳 Currently mastering **Docker, CI/CD pipelines & AWS deployments**
+- 🐳 Currently learning **Docker, CI/CD pipelines & AWS deployments**
 - ⚡ Love working with **real-time systems** — Socket.io, Redis, live tracking
+- 💳 Experience integrating **Razorpay** and **Cashfree** payment gateways
 - 🛠️ Always exploring new tools to ship better, faster, and cleaner code
-- 📬 Open to **internships, freelance work & full-time roles**
+- 📬 Open to **full-time Full Stack Developer roles** and freelance work
 
 ---
 
@@ -63,7 +66,7 @@
 > On-demand home repair service platform connecting users with electricians and technicians in real time.
 
 - 🔌 Users can raise repair requests and get matched with nearby service providers
-- ⚡ Real-time communication using **Socket.io** & **Redis** 
+- ⚡ Real-time communication using **Socket.io** & **Redis**
 - 🛠️ **Tech Stack:** MERN, Socket.io, Redis
 
 ---
@@ -74,6 +77,17 @@
 - 📍 Live location tracking with **real-time map updates**
 - 💳 Seamless payments via **Razorpay**
 - 🛠️ **Tech Stack:** MERN, Razorpay, Maps API
+
+---
+
+### 🚌 BusGo
+> A bus seat booking backend with seat locking, advance booking, and live seat updates.
+
+- 🔒 Seat locking with **Redis** so two users can't book the same seat
+- 📅 Advance booking for future travel dates
+- ⚡ Live seat availability updates using **Socket.io**
+- 💳 Payments via **Razorpay**
+- 🛠️ **Tech Stack:** Node.js, PostgreSQL, Prisma, Redis, Socket.io, Razorpay
 
 ---
 
